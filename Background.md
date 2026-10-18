@@ -1,4 +1,4 @@
-1. document (link needed), written as background for the VVD Community work last year at Dagstuhl
+1. [Understanding Variables and the Variable Cascade in DDI-CDI (pdf)](Understanding_Variables_and_the_Variable_Cascade_in_DDI.pdf), written as background for the VVD Community work last year at Dagstuhl
 
 2. Use case descriptions from the Community Group (GitHub [repository](https://github.com/w3c-cg/datadoc) and corresponding [pages](https://w3c-cg.github.io/datadoc/))
 
