@@ -2,7 +2,7 @@
 
 This repository contains the activity of the *Variable Description Vocabulary* (VVD) task force of the *Dataset Exchange Working Group* (DXWG).
 
-- **Current VVD editor's draft**: https://w3c.github.io/dx-vvd/
+- **Current VVD editor's draft**: https://w3c.github.io/dx-vvd/spec/
 - [DXWG's home page](https://www.w3.org/groups/wg/dx/): includes information on how to participate
 - [Charter](https://w3c.github.io/dx-wg-charter/): provides the scope of the Working Group, including for this deliverable
 - [Background materials](resources/README.md)
@@ -11,9 +11,6 @@ This repository contains the activity of the *Variable Description Vocabulary* (
 ## Specification
 
 The specification of the *Variable Description Vocabulary* (VVD) uses [ReSpec](https://respec.org/docs/).
-
-
-### Edition process
 
 [ReSpec's support of markdown]((https://respec.org/docs/#markdown)) is used for writing the specification content.
 The specification is split into **per-section markdown documents** in [`spec/sections`](spec/sections). Content should be written in these documents only.
@@ -38,4 +35,4 @@ to `index-[date].html`
 
 #### Published editor's draft:
 
-Once you commit the generated `index.html`, it is visible from the Github pages: https://w3c.github.io/dx-vvd/.
+Once you commit the generated `index.html`, it is visible from the Github pages: https://w3c.github.io/dx-vvd/spec/.
