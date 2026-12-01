@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8">
-<meta name="generator" content="ReSpec 37.6.1">
+<meta name="generator" content="ReSpec 37.7.3">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <style>
 .issue-label{text-transform:initial}
@@ -130,13 +130,20 @@ var[data-type]:hover::after,var[data-type]:hover::before{opacity:1}
   "specStatus": "ED",
   "format": "markdown",
   "shortName": "dxwg-vvd",
-  "group": "dxwg",
+  "group": "wg/dx",
   "github": "https://github.com/w3c/dx-vvd/",
   "latestVersion": null,
   "wgURI": "https://www.w3.org/groups/wg/dx/",
-  "wgPublicList": "public-dxwg-wg ",
+  "wgPublicList": "public-dxwg-wg",
   "issueBase": "https://github.com/w3c/dx-vvd/issues",
   "editors": [
+    {
+      "name": "Dan Gilman",
+      "company": "",
+      "url": "",
+      "orcid": "",
+      "companyURL": ""
+    },
     {
       "name": "Arofan Gregory",
       "company": "CODATA - Committee on Data for Science and Technology",
@@ -152,20 +159,23 @@ var[data-type]:hover::after,var[data-type]:hover::before{opacity:1}
       "companyURL": "https://www.cnrs.fr/"
     }
   ],
-  "publishISODate": "2026-11-27T00:00:00.000Z",
-  "generatedSubtitle": "27 November 2026"
+  "publishISODate": "2026-12-01T00:00:00.000Z",
+  "generatedSubtitle": "W3C Editor's Draft 01 December 2026"
 }</script>
-<link rel="stylesheet" href="https://www.w3.org/StyleSheets/TR/2021/base.css">
+<link rel="stylesheet" href="https://www.w3.org/StyleSheets/TR/2021/W3C-ED">
 <link rel="stylesheet" href="https://www.w3.org/StyleSheets/TR/2021/dark.css" disabled=""></head>
 
 <body class="h-entry"><div class="head">
-    
+    <p class="logos"><a class="logo" href="https://www.w3.org/"><img crossorigin="" alt="W3C" height="48" src="https://www.w3.org/StyleSheets/TR/2021/logos/W3C" width="72">
+  </a></p>
     <h1 id="title" class="title">Vocabulary for Variables Description (VVD)</h1> 
-    <p id="w3c-state"> <time class="dt-published" datetime="2026-11-27">27 November 2026</time></p>
+    <p id="w3c-state"><a href="https://www.w3.org/standards/types#ED">W3C Editor's Draft</a> <time class="dt-published" datetime="2026-12-01">01 December 2026</time></p>
     <details open="">
       <summary>More details about this document</summary>
       <dl>
-        
+        <dt>This version:</dt><dd>
+                  <a class="u-url" href="https://w3c.github.io/dx-vvd/">https://w3c.github.io/dx-vvd/</a>
+                </dd>
         <dt>Latest published version:</dt><dd>
                   none
                 </dd>
@@ -181,6 +191,8 @@ var[data-type]:hover::after,var[data-type]:hover::before{opacity:1}
         <dt>
                   Editors:
                 </dt><dd class="editor p-author h-card vcard">
+    <span class="p-name fn">Dan Gilman</span>
+  </dd><dd class="editor p-author h-card vcard">
     <span class="p-name fn">Arofan Gregory</span><a class="p-name orcid" href="https://orcid.org/0000-0003-1067-7659"><svg width="16" height="16" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
     <style>
 
@@ -212,7 +224,7 @@ var[data-type]:hover::after,var[data-type]:hover::before{opacity:1}
         (<a href="https://github.com/w3c/dx-vvd/pulls/">pull requests</a>,
         <a href="https://github.com/w3c/dx-vvd/issues/new/choose">new issue</a>,
         <a href="https://github.com/w3c/dx-vvd/issues/">open issues</a>)
-      </dd><dd><a href="mailto:public-dxwg-wg @w3.org?subject=%5Bdxwg-vvd%5D%20YOUR%20TOPIC%20HERE">public-dxwg-wg @w3.org</a> with subject line <kbd>[dxwg-vvd] <em>… message topic …</em></kbd> (<a rel="discussion" href="https://lists.w3.org/Archives/Public/public-dxwg-wg">archives</a>)</dd>
+      </dd><dd><a href="mailto:public-dxwg-wg@w3.org?subject=%5Bdxwg-vvd%5D%20YOUR%20TOPIC%20HERE">public-dxwg-wg@w3.org</a> with subject line <kbd>[dxwg-vvd] <em>… message topic …</em></kbd> (<a rel="discussion" href="https://lists.w3.org/Archives/Public/public-dxwg-wg">archives</a>)</dd>
         
         
       </dl>
@@ -233,11 +245,42 @@ var[data-type]:hover::after,var[data-type]:hover::before{opacity:1}
     <hr title="Separator for header">
   </div><section id="abstract" class="introductory"><h2 id="abstract">Abstract</h2><p>This document provides a specification for the Vocabulary for Variable Description (VVD), a model for machine-actionable and interoperable dataset variable specifications, enabling users to semantically describe variables contained in datasets and their relationships.</p>
 <div class="note" role="note" id="issue-container-generatedID"><div class="note-title marker" id="h-note"><span>Note</span><span class="issue-label">: VVD namespace</span></div><aside class=""><p>Anticipate here VVD's namespace and suggested prefix (vvd)</p>
-</aside></div></section><section id="sotd" class="introductory"><h2>Status of This Document</h2><p>
-      This document is merely a <abbr title="World Wide Web Consortium">W3C</abbr>-internal
-       document. It has no official standing
-      of any kind and does not represent consensus of the <abbr title="World Wide Web Consortium">W3C</abbr> Membership.
-    </p></section><nav id="toc"><h2 class="introductory" id="table-of-contents">Table of Contents</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#abstract">Abstract</a></li><li class="tocline"><a class="tocxref" href="#sotd">Status of This Document</a></li><li class="tocline"><a class="tocxref" href="#conformance"><bdi class="secno">1. </bdi>Conformance</a></li><li class="tocline"><a class="tocxref" href="#introduction"><bdi class="secno">2. </bdi>Introduction</a></li><li class="tocline"><a class="tocxref" href="#origins"><bdi class="secno">3. </bdi>Origins and Purpose of VVD</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#purpose"><bdi class="secno">3.1 </bdi>Purpose</a></li><li class="tocline"><a class="tocxref" href="#origins-0"><bdi class="secno">3.2 </bdi>Origins</a></li></ol></li><li class="tocline"><a class="tocxref" href="#namespaces"><bdi class="secno">4. </bdi>Namespaces</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#normative-namespaces"><bdi class="secno">4.1 </bdi>Normative namespaces</a></li><li class="tocline"><a class="tocxref" href="#non-normative-namespaces"><bdi class="secno">4.2 </bdi>Non-normative namespaces</a></li></ol></li><li class="tocline"><a class="tocxref" href="#use-cases"><bdi class="secno">5. </bdi>Use Cases &amp; Requirements</a></li><li class="tocline"><a class="tocxref" href="#vocabulary-overview"><bdi class="secno">6. </bdi>Vocabulary Overview</a></li><li class="tocline"><a class="tocxref" href="#vocabulary-specification"><bdi class="secno">7. </bdi>Vocabulary Specification</a></li><li class="tocline"><a class="tocxref" href="#examples"><bdi class="secno">8. </bdi>Examples</a></li></ol></nav><section id="conformance"><div class="header-wrapper"><h2 id="x1-conformance"><bdi class="secno">1. </bdi>Conformance</h2><a class="self-link" href="#conformance" aria-label="Permalink for Section 1."></a></div><p>As well as sections marked as non-normative, all authoring guidelines, diagrams, examples, and notes in this specification are non-normative. Everything else in this specification is normative.</p></section><section id="introduction-0"><div class="header-wrapper"><h2 id="introduction"><bdi class="secno">2. </bdi>Introduction</h2><a class="self-link" href="#introduction" aria-label="Permalink for Section 2."></a></div><div class="note" role="note" id="issue-container-generatedID-0"><div class="note-title marker" id="h-note-0"><span>Note</span><span class="issue-label">: Data Variables</span></div><aside class=""><p>Add a subsection here "Data Variables", explain what they are, and adapt the narrative of the previous paragraphs.</p>
+</aside></div></section><section id="sotd" class="introductory"><h2>Status of This Document</h2><p><em>This section describes the status of this
+      document at the time of its publication. A list of current <abbr title="World Wide Web Consortium">W3C</abbr>
+      publications and the latest revision of this technical report can be found
+      in the
+      <a href="https://www.w3.org/TR/"><abbr title="World Wide Web Consortium">W3C</abbr> standards and drafts index</a>.</em></p><p>
+    This document was published by the <a href="https://www.w3.org/groups/wg/dx">Dataset Exchange Working Group</a> as
+    an Editor's Draft. 
+  </p><p>Publication as
+  an Editor's Draft does not imply endorsement
+  by <abbr title="World Wide Web Consortium">W3C</abbr> and its Members. </p><p>
+    This is a draft document and may be updated, replaced, or obsoleted by other
+    documents at any time. It is inappropriate to cite this document as other
+    than a work in progress.
+    
+  </p><p>
+    
+        This document was produced by a group
+        operating under the
+        <a href="https://www.w3.org/policies/patent-policy/"><abbr title="World Wide Web Consortium">W3C</abbr> Patent
+          Policy</a>.
+      
+    
+                    <abbr title="World Wide Web Consortium">W3C</abbr> maintains a
+                    <a rel="disclosure" href="https://www.w3.org/groups/wg/dx/ipr">public list of any patent disclosures</a>
+            made in connection with the deliverables of
+            the group; that page also includes
+            instructions for disclosing a patent. An individual who has actual
+            knowledge of a patent that the individual believes contains
+            <a href="https://www.w3.org/policies/patent-policy/#def-essential">Essential Claim(s)</a>
+            must disclose the information in accordance with
+            <a href="https://www.w3.org/policies/patent-policy/#sec-Disclosure">section 6 of the <abbr title="World Wide Web Consortium">W3C</abbr> Patent Policy</a>.
+          
+  </p><p>
+                          This document is governed by the
+                          <a id="w3c_process_revision" href="https://www.w3.org/policies/process/20250818/">18 August 2025 <abbr title="World Wide Web Consortium">W3C</abbr> Process Document</a>.
+                        </p></section><nav id="toc"><h2 class="introductory" id="table-of-contents">Table of Contents</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#abstract">Abstract</a></li><li class="tocline"><a class="tocxref" href="#sotd">Status of This Document</a></li><li class="tocline"><a class="tocxref" href="#conformance"><bdi class="secno">1. </bdi>Conformance</a></li><li class="tocline"><a class="tocxref" href="#introduction"><bdi class="secno">2. </bdi>Introduction</a></li><li class="tocline"><a class="tocxref" href="#origins"><bdi class="secno">3. </bdi>Origins and Purpose of VVD</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#purpose"><bdi class="secno">3.1 </bdi>Purpose</a></li><li class="tocline"><a class="tocxref" href="#origins-0"><bdi class="secno">3.2 </bdi>Origins</a></li></ol></li><li class="tocline"><a class="tocxref" href="#namespaces"><bdi class="secno">4. </bdi>Namespaces</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#normative-namespaces"><bdi class="secno">4.1 </bdi>Normative namespaces</a></li><li class="tocline"><a class="tocxref" href="#non-normative-namespaces"><bdi class="secno">4.2 </bdi>Non-normative namespaces</a></li></ol></li><li class="tocline"><a class="tocxref" href="#use-cases"><bdi class="secno">5. </bdi>Use Cases &amp; Requirements</a></li><li class="tocline"><a class="tocxref" href="#vocabulary-overview"><bdi class="secno">6. </bdi>Vocabulary Overview</a></li><li class="tocline"><a class="tocxref" href="#vocabulary-specification"><bdi class="secno">7. </bdi>Vocabulary Specification</a></li><li class="tocline"><a class="tocxref" href="#examples"><bdi class="secno">8. </bdi>Examples</a></li></ol></nav><section id="conformance"><div class="header-wrapper"><h2 id="x1-conformance"><bdi class="secno">1. </bdi>Conformance</h2><a class="self-link" href="#conformance" aria-label="Permalink for Section 1."></a></div><p>As well as sections marked as non-normative, all authoring guidelines, diagrams, examples, and notes in this specification are non-normative. Everything else in this specification is normative.</p></section><section id="introduction-0"><div class="header-wrapper"><h2 id="introduction"><bdi class="secno">2. </bdi>Introduction</h2><a class="self-link" href="#introduction" aria-label="Permalink for Section 2."></a></div><div class="note" role="note" id="issue-container-generatedID-0"><div class="note-title marker" id="h-note-0"><span>Note</span><span class="issue-label">: Data Variables</span></div><aside class=""><p>Add a subsection here "Data Variables", explain what they are, and adapt the narrative of the previous paragraphs.</p>
 </aside></div><p>Sharing data among researchers, governments and citizens, whether openly or not, requires the provision of metadata. Different communities use different metadata standards to describe their datasets, some of which are highly specialized. At a general level <abbr title="World Wide Web Consortium">W3C</abbr>’s Data Catalog Vocabulary, <a href="https://www.w3.org/TR/vocab-dcat/">DCAT</a>, is in widespread use, but so too are <a href="https://ckan.org/">CKAN</a>'s native schema, schema.org's <a href="http://schema.org/Dataset">dataset description</a> vocabulary, <a href="http://www.iso.org/iso/catalogue_detail?csnumber=26020">ISO 19115</a>, <a href="http://www.ddialliance.org/explore-documentation">DDI</a>, <a href="https://sdmx.org/">SDMX</a>, <a href="https://huggingface.co/docs/hub/en/datasets-cards">Hugging Face's Dataset Cards</a>, <a href="http://www.eurocris.org/cerif/main-features-cerif">CERIF</a>, <a href="https://www.w3.org/TR/void/" title="Describing Linked Datasets with the VoID Vocabulary">VoID</a>, <a href="http://inspire.ec.europa.eu/index.cfm/pageid/101">INSPIRE</a> and, in the healthcare and life sciences domain, the <a href="https://www.w3.org/TR/hcls-dataset/">Dataset Description vocabulary</a> and <a href="https://github.com/biocaddie/WG3-MetadataSpecifications">DATS</a> (<a href="https://doi.org/10.1101/103143" title="DATS: the data tag suite to enable discoverability of datasets">ref</a>) among others. The machine learning, AI, and scientific data communities have recently proposed <a href="https://mlcommons.org/working-groups/data/croissant/">Croissant</a> and <a href="https://www.researchobject.org/ro-crate/">RO-Crates</a> for similar purposes, with an increasing trend of including more fine-grained metadata at the variable level for the machine-actionability of ML/AI models and agents.</p><p></p>
 <p>Variables are a fundamental concept in dataset design, dataset search and model training and compositionality. Despite the success of the previous WG charter in publishing DCAT-3, there is still a need for describing the variables encoded within datasets in an explicitly and semantically interoperable manner. This need is also underlined by the growing ecosystem of standards towards  data AI readiness. Variable descriptions are partly covered in existing recommendations like the <a href="https://www.w3.org/TR/tabular-metadata/">Metadata Vocabulary for Tabular Data</a> (used to annotate tabular data) and the <a href="https://www.w3.org/TR/vocab-data-cube/">RDF Data Cube Vocabulary</a>, QB (used to describe statistical data and time series). While these recommendations have been successful and are in wide use, variable descriptions still must be addressed to guarantee adoption across different communities, including automated agents.</p>
 <p>This document provides a specification for the Vocabulary for Variable Description (VVD), a model for machine-actionable and interoperable dataset variable specifications, enabling users to semantically describe variables contained in datasets and their relationships.</p>
