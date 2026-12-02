@@ -19,20 +19,20 @@ The specification is split into **per-section markdown documents** in [`spec/sec
 
 `spec/dev.html` contains the ReSpec configuration, from which the specification is generated.
 
-### Edition process
+### Contribution process
 
 **Requirement**: python or node.js (to run a web server for ReSpec rendering).
 
-#### How to render the document locally:
-- cd to [spec](spec).
+#### Contributor: how to render the document locally
+- Write contributions in the per-section markdown documents in [`spec/sections`](spec/sections).
 - Store local assets (images, js, css) in the [`spec/resources`](spec/resources) folder, 
-  use relative paths to link to them.
-- Run an HTTP server (from this directory): `python3 -m http.server` or `npx server`
+  use relative paths to link to them from the markdown documents.
+- Run an HTTP server (from the repository root directory): `python3 -m http.server` or `npx server`
 - Open `dev.html` with a web browser, e.g. http://localhost:8000/spec/dev.html.
-- [Export the rendered web page](https://respec.org/docs/#static-snapshots) (button ReSpec/Export/HTML).
-to `index-[date].html`
+
+#### Editor: how to publish a new snapshot
+
+- [Export the rendered web page](https://respec.org/docs/#static-snapshots) (button ReSpec/Export/HTML) to `index-[date].html`
 - Copy it to `index.html` to publish it as the last editor's draft.
 
-#### Published editor's draft:
-
-Once you commit the generated `index.html`, it is visible from the Github pages: https://w3c.github.io/dx-vvd/spec/.
+Once you commit the generated `index.html`, it will shortly be visible from the Github pages: https://w3c.github.io/dx-vvd/spec/.
